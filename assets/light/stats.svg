@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="t">
-<title id="t">Stats: 476 commits, 75 PRs, 41 repos, 4 stars, 3 followers. Languages: JavaScript 42.1%, Python 30.5%, Java 17.7%, CSS 3.0%, Shell 2.5%, Other 4.1%</title>
+<title id="t">Stats: 477 commits, 75 PRs, 41 repos, 4 stars, 3 followers. Languages: JavaScript 44.5%, Python 29.3%, Java 17.0%, CSS 2.8%, Shell 2.4%, Other 3.9%</title>
 <style>
 text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
 .p{animation:pop 12s cubic-bezier(.2,.8,.3,1) infinite both;transform-box:fill-box;transform-origin:center}
@@ -34,7 +34,7 @@ text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,
 <rect x="28" y="108" width="58" height="8" rx="1.5" fill="#e0262c" class="p d18"/>
 <rect x="28" y="97" width="58" height="8" rx="1.5" fill="#ef3d3d" class="p d20"/>
 <rect x="28" y="86" width="58" height="8" rx="1.5" fill="#f8827a" class="p d21"/>
-<text x="57" y="76" font-size="16" font-weight="700" fill="#1b1a1f" text-anchor="middle" class="f d24">476</text>
+<text x="57" y="76" font-size="16" font-weight="700" fill="#1b1a1f" text-anchor="middle" class="f d24">477</text>
 <text x="57" y="270" font-size="12" fill="#7d7369" text-anchor="middle" class="f d3">commits</text>
 <rect x="110" y="240" width="58" height="8" rx="1.5" fill="#a3131a" class="p d7"/>
 <rect x="110" y="229" width="58" height="8" rx="1.5" fill="#a3131a" class="p d8"/>
@@ -103,9 +103,9 @@ text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,
 <rect x="635.6" y="117.2" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d17"/>
 <rect x="470" y="135.6" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d18"/>
 <rect x="488.4" y="135.6" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d16"/>
-<rect x="506.8" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d18"/>
-<rect x="525.2" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d19"/>
-<rect x="543.6" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d17"/>
+<rect x="506.8" y="135.6" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d18"/>
+<rect x="525.2" y="135.6" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d19"/>
+<rect x="543.6" y="135.6" width="15" height="15" rx="1.5" fill="#e01b1b" class="p d17"/>
 <rect x="562" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d17"/>
 <rect x="580.4" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d17"/>
 <rect x="598.8" y="135.6" width="15" height="15" rx="1.5" fill="#2a2730" class="p d20"/>
@@ -134,7 +134,7 @@ text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,
 <rect x="470" y="190.8" width="15" height="15" rx="1.5" fill="#2a2730" class="p d24"/>
 <rect x="488.4" y="190.8" width="15" height="15" rx="1.5" fill="#2a2730" class="p d24"/>
 <rect x="506.8" y="190.8" width="15" height="15" rx="1.5" fill="#2a2730" class="p d26"/>
-<rect x="525.2" y="190.8" width="15" height="15" rx="1.5" fill="#f8827a" class="p d26"/>
+<rect x="525.2" y="190.8" width="15" height="15" rx="1.5" fill="#2a2730" class="p d26"/>
 <rect x="543.6" y="190.8" width="15" height="15" rx="1.5" fill="#f8827a" class="p d25"/>
 <rect x="562" y="190.8" width="15" height="15" rx="1.5" fill="#f8827a" class="p d26"/>
 <rect x="580.4" y="190.8" width="15" height="15" rx="1.5" fill="#f8827a" class="p d26"/>
@@ -161,11 +161,11 @@ text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,
 <rect x="598.8" y="227.6" width="15" height="15" rx="1.5" fill="#d9ccbf" class="p d33"/>
 <rect x="617.2" y="227.6" width="15" height="15" rx="1.5" fill="#d9ccbf" class="p d34"/>
 <rect x="635.6" y="227.6" width="15" height="15" rx="1.5" fill="#d9ccbf" class="p d35"/>
-<g class="f d12"><rect x="676" y="67" width="10" height="10" rx="1.5" fill="#e01b1b"/><text x="694" y="76" font-size="12" font-weight="600" fill="#1b1a1f">JavaScript</text><text x="820" y="76" font-size="11" fill="#7d7369" text-anchor="end">42.1%</text></g>
-<g class="f d14"><rect x="676" y="93" width="10" height="10" rx="1.5" fill="#2a2730"/><text x="694" y="102" font-size="12" font-weight="600" fill="#1b1a1f">Python</text><text x="820" y="102" font-size="11" fill="#7d7369" text-anchor="end">30.5%</text></g>
-<g class="f d17"><rect x="676" y="119" width="10" height="10" rx="1.5" fill="#f8827a"/><text x="694" y="128" font-size="12" font-weight="600" fill="#1b1a1f">Java</text><text x="820" y="128" font-size="11" fill="#7d7369" text-anchor="end">17.7%</text></g>
-<g class="f d19"><rect x="676" y="145" width="10" height="10" rx="1.5" fill="#8f0f15"/><text x="694" y="154" font-size="12" font-weight="600" fill="#1b1a1f">CSS</text><text x="820" y="154" font-size="11" fill="#7d7369" text-anchor="end">3.0%</text></g>
-<g class="f d22"><rect x="676" y="171" width="10" height="10" rx="1.5" fill="#a79c92"/><text x="694" y="180" font-size="12" font-weight="600" fill="#1b1a1f">Shell</text><text x="820" y="180" font-size="11" fill="#7d7369" text-anchor="end">2.5%</text></g>
-<g class="f d24"><rect x="676" y="197" width="10" height="10" rx="1.5" fill="#d9ccbf"/><text x="694" y="206" font-size="12" font-weight="600" fill="#1b1a1f">Other</text><text x="820" y="206" font-size="11" fill="#7d7369" text-anchor="end">4.1%</text></g>
+<g class="f d12"><rect x="676" y="67" width="10" height="10" rx="1.5" fill="#e01b1b"/><text x="694" y="76" font-size="12" font-weight="600" fill="#1b1a1f">JavaScript</text><text x="820" y="76" font-size="11" fill="#7d7369" text-anchor="end">44.5%</text></g>
+<g class="f d14"><rect x="676" y="93" width="10" height="10" rx="1.5" fill="#2a2730"/><text x="694" y="102" font-size="12" font-weight="600" fill="#1b1a1f">Python</text><text x="820" y="102" font-size="11" fill="#7d7369" text-anchor="end">29.3%</text></g>
+<g class="f d17"><rect x="676" y="119" width="10" height="10" rx="1.5" fill="#f8827a"/><text x="694" y="128" font-size="12" font-weight="600" fill="#1b1a1f">Java</text><text x="820" y="128" font-size="11" fill="#7d7369" text-anchor="end">17.0%</text></g>
+<g class="f d19"><rect x="676" y="145" width="10" height="10" rx="1.5" fill="#8f0f15"/><text x="694" y="154" font-size="12" font-weight="600" fill="#1b1a1f">CSS</text><text x="820" y="154" font-size="11" fill="#7d7369" text-anchor="end">2.8%</text></g>
+<g class="f d22"><rect x="676" y="171" width="10" height="10" rx="1.5" fill="#a79c92"/><text x="694" y="180" font-size="12" font-weight="600" fill="#1b1a1f">Shell</text><text x="820" y="180" font-size="11" fill="#7d7369" text-anchor="end">2.4%</text></g>
+<g class="f d24"><rect x="676" y="197" width="10" height="10" rx="1.5" fill="#d9ccbf"/><text x="694" y="206" font-size="12" font-weight="600" fill="#1b1a1f">Other</text><text x="820" y="206" font-size="11" fill="#7d7369" text-anchor="end">3.9%</text></g>
 <text x="470" y="270" font-size="10" fill="#b9ada1" class="f d24">by bytes in public repos, excluding Jupyter Notebook</text>
 </svg>

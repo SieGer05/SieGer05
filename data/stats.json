@@ -2,7 +2,7 @@
  "login": "SieGer05",
  "name": "Mohamed Amine DJILI",
  "counts": {
-  "commits": 476,
+  "commits": 477,
   "prs": 75,
   "issues": 0,
   "repos": 41,
@@ -12,31 +12,31 @@
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.4214467349461771
+   "share": 0.4453843047705138
   },
   {
    "name": "Python",
-   "share": 0.30548334601886107
+   "share": 0.2928440103393395
   },
   {
    "name": "Java",
-   "share": 0.17747982270109455
+   "share": 0.17013661697582202
   },
   {
    "name": "CSS",
-   "share": 0.029654895776130435
+   "share": 0.0284279281291524
   },
   {
    "name": "Shell",
-   "share": 0.024753682990945915
+   "share": 0.023729502417096524
   },
   {
    "name": "Other",
-   "share": 0.0411815175667909
+   "share": 0.03947763736807576
   }
  ],
  "calendar": {
-  "total": 518,
+  "total": 519,
   "weeks": [
    [
     {
@@ -1975,7 +1975,7 @@
     },
     {
      "date": "2026-12-15",
-     "count": 0,
+     "count": 1,
      "weekday": 2
     }
    ]
@@ -1983,9 +1983,9 @@
  },
  "streaks": {
   "current": {
-   "length": 0,
-   "start": null,
-   "end": null
+   "length": 1,
+   "start": "2026-12-15",
+   "end": "2026-12-15"
   },
   "longest": {
    "length": 11,
