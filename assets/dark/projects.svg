@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" role="img" aria-labelledby="t">
+<title id="t">Projects</title>
+<style>
+text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.p{animation:pop 12s cubic-bezier(.2,.8,.3,1) infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade 12s ease-out infinite both}
+.n{animation:noise 12s linear infinite both}
+.g{animation:glow 1.6s ease-in-out infinite alternate}
+@keyframes pop{0%{opacity:0;transform:scale(.1)}2.5%{opacity:1;transform:scale(1.3)}4.5%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}81%{opacity:0;transform:scale(.1)}100%{opacity:0;transform:scale(.1)}}
+@keyframes fade{0%{opacity:0;transform:translateX(-6px)}4%{opacity:1;transform:translateX(0)}78%{opacity:1;transform:translateX(0)}81%{opacity:0}100%{opacity:0}}
+@keyframes noise{0%{opacity:0}1%{opacity:.9}8%{opacity:.6}13%{opacity:0}100%{opacity:0}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.d0{animation-delay:0.00s}
+@media (prefers-reduced-motion:reduce){.p,.f,.g{animation:none}.n{display:none}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="51" rx="10" fill="#0b0b0e" stroke="#1c1c22"/>
+<g class="f d0">
+<rect x="20" y="22" width="10" height="10" rx="1.5" fill="#ff2b2b"/>
+<text x="38" y="32" font-size="15.5" font-weight="700" fill="#f1f1f3">projects</text>
+<text x="121.2" y="32" font-size="12" fill="#8b8b96" xml:space="preserve">gh repo list --pinned</text>
+</g>
+</svg>

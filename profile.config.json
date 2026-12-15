@@ -1,0 +1,73 @@
+{
+  "login": "SieGer05",
+  "wordmark": "DJILI",
+  "tagline": "AI software engineer who builds AI you can trust",
+  "location": "Casablanca, Morocco",
+  "facts": ["Cisco CyberOps Associate · RHCSA", "AR · FR · EN"],
+
+  "about": [
+    { "head": true, "message": "AI Software Engineer at Birdman: agents, RAG, full-stack", "when": "now" },
+    { "message": "shipped a voice AI receptionist POC and an agent-driven video studio", "when": "Nov 2026" },
+    { "message": "wrote Birdman Skills: 41 engineering skills for AI coding agents", "when": "Aug 2026" },
+    { "message": "PFE at Birdman: built Omni-Agents, AI assistants on web and WhatsApp", "when": "Feb 2026" },
+    { "message": "Data Software internship: FENNEC, a server security audit platform", "when": "Jul 2025" },
+    { "message": "ENSET Mohammedia: engineering in cybersecurity and digital trust", "when": "2023" },
+    { "message": "init: DUT in systems and network administration, EST Oujda", "when": "2021" }
+  ],
+
+  "stack": [
+    { "icon": "python", "label": "Python" },
+    { "icon": "typescript", "label": "TypeScript" },
+    { "icon": "fastapi", "label": "FastAPI" },
+    { "icon": "nodedotjs", "label": "Node.js" },
+    { "icon": "react", "label": "React" },
+    { "icon": "nextdotjs", "label": "Next.js" },
+    { "icon": "tailwindcss", "label": "Tailwind" },
+    { "icon": "postgresql", "label": "PostgreSQL" },
+    { "icon": "redis", "label": "Redis" },
+    { "icon": "langchain", "label": "LangChain" },
+    { "icon": "qdrant", "label": "Qdrant" },
+    { "icon": "claude", "label": "Claude Code" },
+    { "icon": "docker", "label": "Docker" },
+    { "icon": "githubactions", "label": "Actions" },
+    { "icon": "springboot", "label": "Spring Boot" },
+    { "icon": "kalilinux", "label": "Kali Linux" }
+  ],
+
+  "stats": {
+    "bars": ["commits", "prs", "repos", "stars", "followers"],
+    "includePrivateRepos": false,
+    "excludeLanguages": ["Jupyter Notebook"],
+    "topLanguages": 5
+  },
+
+  "projects": [
+    {
+      "repo": "IntelGPT",
+      "description": "RAG threat-intel assistant over MITRE ATT&CK and ChromaDB: cited answers, query rewriting, safety filters.",
+      "tags": ["RAG", "ChromaDB", "MITRE"]
+    },
+    {
+      "repo": "Deep-Intrusion-Detection-GRU",
+      "description": "Network intrusion detection on a bidirectional GRU, about 98% accuracy on UNSW-NB15.",
+      "tags": ["TensorFlow", "Keras", "IDS"]
+    },
+    {
+      "repo": "Fennec",
+      "description": "Server security audit platform from my Data Software internship: SSH, Apache and MariaDB checked against CIS, OWASP and NIST.",
+      "tags": ["CIS", "OWASP", "ML"]
+    },
+    {
+      "repo": "axios-breach-detector",
+      "description": "Detects the Axios npm supply-chain compromise: scripts, IOCs and step-by-step remediation.",
+      "tags": ["IOCs", "npm", "DFIR"]
+    }
+  ],
+
+  "socials": [
+    { "kind": "github", "label": "GitHub", "url": "https://github.com/SieGer05" },
+    { "kind": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/djili-mohamed-amine-5017b01a0" },
+    { "kind": "x", "label": "X", "url": "https://x.com/sieger45540303" },
+    { "kind": "email", "label": "Email", "url": "mailto:aminedjili29@gmail.com" }
+  ]
+}
