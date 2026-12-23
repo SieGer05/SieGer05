@@ -36,7 +36,7 @@
   }
  ],
  "calendar": {
-  "total": 520,
+  "total": 543,
   "weeks": [
    [
     {
@@ -1948,7 +1948,7 @@
     },
     {
      "date": "2026-12-17",
-     "count": 0,
+     "count": 8,
      "weekday": 4
     },
     {
@@ -1977,15 +1977,20 @@
      "date": "2026-12-22",
      "count": 0,
      "weekday": 2
+    },
+    {
+     "date": "2026-12-23",
+     "count": 15,
+     "weekday": 3
     }
    ]
   ]
  },
  "streaks": {
   "current": {
-   "length": 0,
-   "start": null,
-   "end": null
+   "length": 1,
+   "start": "2026-12-23",
+   "end": "2026-12-23"
   },
   "longest": {
    "length": 11,
