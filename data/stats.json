@@ -36,7 +36,7 @@
   }
  ],
  "calendar": {
-  "total": 555,
+  "total": 572,
   "weeks": [
    [
     {
@@ -1985,8 +1985,13 @@
     },
     {
      "date": "2026-12-24",
-     "count": 0,
+     "count": 17,
      "weekday": 4
+    },
+    {
+     "date": "2026-12-25",
+     "count": 0,
+     "weekday": 5
     }
    ]
   ]
