@@ -36,7 +36,7 @@
   }
  ],
  "calendar": {
-  "total": 572,
+  "total": 1034,
   "weeks": [
    [
     {
@@ -1842,7 +1842,7 @@
     },
     {
      "date": "2026-11-27",
-     "count": 0,
+     "count": 1,
      "weekday": 5
     },
     {
@@ -1864,22 +1864,22 @@
     },
     {
      "date": "2026-12-01",
-     "count": 0,
+     "count": 42,
      "weekday": 2
     },
     {
      "date": "2026-12-02",
-     "count": 0,
+     "count": 22,
      "weekday": 3
     },
     {
      "date": "2026-12-03",
-     "count": 0,
+     "count": 22,
      "weekday": 4
     },
     {
      "date": "2026-12-04",
-     "count": 0,
+     "count": 31,
      "weekday": 5
     },
     {
@@ -1896,27 +1896,27 @@
     },
     {
      "date": "2026-12-07",
-     "count": 0,
+     "count": 17,
      "weekday": 1
     },
     {
      "date": "2026-12-08",
-     "count": 0,
+     "count": 30,
      "weekday": 2
     },
     {
      "date": "2026-12-09",
-     "count": 30,
+     "count": 53,
      "weekday": 3
     },
     {
      "date": "2026-12-10",
-     "count": 24,
+     "count": 48,
      "weekday": 4
     },
     {
      "date": "2026-12-11",
-     "count": 0,
+     "count": 6,
      "weekday": 5
     },
     {
@@ -1938,22 +1938,22 @@
     },
     {
      "date": "2026-12-15",
-     "count": 9,
+     "count": 40,
      "weekday": 2
     },
     {
      "date": "2026-12-16",
-     "count": 11,
+     "count": 47,
      "weekday": 3
     },
     {
      "date": "2026-12-17",
-     "count": 8,
+     "count": 48,
      "weekday": 4
     },
     {
      "date": "2026-12-18",
-     "count": 0,
+     "count": 24,
      "weekday": 5
     },
     {
@@ -1965,17 +1965,17 @@
    [
     {
      "date": "2026-12-20",
-     "count": 0,
+     "count": 5,
      "weekday": 0
     },
     {
      "date": "2026-12-21",
-     "count": 0,
+     "count": 42,
      "weekday": 1
     },
     {
      "date": "2026-12-22",
-     "count": 0,
+     "count": 15,
      "weekday": 2
     },
     {
@@ -1985,13 +1985,18 @@
     },
     {
      "date": "2026-12-24",
-     "count": 17,
+     "count": 33,
      "weekday": 4
     },
     {
      "date": "2026-12-25",
-     "count": 0,
+     "count": 35,
      "weekday": 5
+    },
+    {
+     "date": "2026-12-26",
+     "count": 0,
+     "weekday": 6
     }
    ]
   ]
