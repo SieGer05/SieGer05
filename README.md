@@ -22,13 +22,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/stats.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/light/stats.svg">
-  <img alt="477 commits, 75 pull requests, 41 public repositories, 4 stars. Languages: JavaScript 44.5%, Python 29.3%, Java 17.0%, CSS 2.8%, Shell 2.4%, Other 3.9%." src="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/stats.svg" width="100%">
+  <img alt="478 commits, 75 pull requests, 41 public repositories, 4 stars. Languages: JavaScript 44.5%, Python 29.3%, Java 17.0%, CSS 2.8%, Shell 2.4%, Other 3.9%." src="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/stats.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/streak.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/light/streak.svg">
-  <img alt="1034 contributions in the last year; current streak 0 days, longest 11 days." src="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/streak.svg" width="100%">
+  <img alt="1035 contributions in the last year; current streak 7 days, longest 11 days." src="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/streak.svg" width="100%">
 </picture>
 
 <picture>

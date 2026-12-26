@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img" aria-labelledby="t">
-<title id="t">1,034 contributions in the last year. Current streak 0 days, longest 11 days.</title>
+<title id="t">1,035 contributions in the last year. Current streak 7 days, longest 11 days.</title>
 <style>
 text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
 .p{animation:pop .5s cubic-bezier(.2,.8,.3,1) both;transform-box:fill-box;transform-origin:center}
@@ -393,10 +393,10 @@ text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,
 <rect x="664.3" y="111.2" width="9.5" height="9.5" rx="1.5" fill="#a90f16" class="p d38"/>
 <rect x="664.3" y="122.9" width="9.5" height="9.5" rx="1.5" fill="#a90f16" class="p d38"/>
 <rect x="664.3" y="134.7" width="9.5" height="9.5" rx="1.5" fill="#a90f16" class="p d37"/>
-<rect x="664.3" y="146.4" width="9.5" height="9.5" rx="1.5" fill="#f0e3d8" class="p d38"/>
+<rect x="664.3" y="146.4" width="9.5" height="9.5" rx="1.5" fill="#f6b8b0" class="p d38"/>
 <g class="g"><rect x="136.2" y="111.2" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d6"/><rect x="136.2" y="122.9" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d7"/><rect x="136.2" y="134.7" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d6"/><rect x="136.2" y="146.4" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d7"/><rect x="147.9" y="76" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d7"/><rect x="147.9" y="87.7" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d6"/><rect x="147.9" y="99.5" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d8"/><rect x="147.9" y="111.2" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d6"/><rect x="147.9" y="122.9" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d7"/><rect x="147.9" y="134.7" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d8"/><rect x="147.9" y="146.4" width="9.5" height="9.5" rx="1.5" fill="#ff6b62" class="p d8"/></g>
 <g class="f d32"><text x="54" y="189.2" font-size="10" fill="#7d7369">less</text><rect x="88" y="180.2" width="11" height="11" rx="1.5" fill="#f0e3d8"/><rect x="102" y="180.2" width="11" height="11" rx="1.5" fill="#f6b8b0"/><rect x="116" y="180.2" width="11" height="11" rx="1.5" fill="#f06e66"/><rect x="130" y="180.2" width="11" height="11" rx="1.5" fill="#e0262c"/><rect x="144" y="180.2" width="11" height="11" rx="1.5" fill="#a90f16"/><text x="162" y="189.2" font-size="10" fill="#7d7369">more</text><rect x="214" y="180.2" width="11" height="11" rx="1.5" fill="#ff6b62"/><text x="231" y="189.2" font-size="10" fill="#7d7369">longest run this year</text></g>
-<g class="f d24"><text x="700" y="62" font-size="22" font-weight="700" fill="#d51a1a">1,034</text><text x="700" y="79" font-size="10" fill="#7d7369">contributions</text><text x="700" y="92" font-size="10" fill="#b9ada1">in the last year</text></g>
-<g class="f d28"><text x="700" y="120" font-size="17" font-weight="700" fill="#1b1a1f">0 days</text><text x="700" y="137" font-size="10" fill="#7d7369">current streak</text><text x="700" y="150" font-size="10" fill="#b9ada1">start one today</text></g>
+<g class="f d24"><text x="700" y="62" font-size="22" font-weight="700" fill="#d51a1a">1,035</text><text x="700" y="79" font-size="10" fill="#7d7369">contributions</text><text x="700" y="92" font-size="10" fill="#b9ada1">in the last year</text></g>
+<g class="f d28"><text x="700" y="120" font-size="17" font-weight="700" fill="#1b1a1f">7 days</text><text x="700" y="137" font-size="10" fill="#7d7369">current streak</text><text x="700" y="150" font-size="10" fill="#b9ada1">Dec 20 – Dec 26</text></g>
 <g class="f d32"><text x="700" y="178" font-size="17" font-weight="700" fill="#1b1a1f">11 days</text><text x="700" y="195" font-size="10" fill="#7d7369">longest streak</text><text x="700" y="208" font-size="10" fill="#b9ada1">Feb 11 – Feb 21</text></g>
 </svg>
