@@ -1,11 +1,11 @@
 // One function per card. Each returns a complete SVG document for one theme.
 import { createHash } from 'node:crypto';
 import {
-  WIDTH, CYCLE, MAX_DELAY, Delays, svgDoc, panel, sectionHead, esc, r1, rng, wrap, fmt, pixelWord, iconColor,
+  WIDTH, MAX_DELAY, Delays, svgDoc, panel, sectionHead, esc, r1, rng, wrap, fmt, pixelWord, iconColor,
 } from './svg.mjs';
 
 const clampDelay = (s) => Math.min(MAX_DELAY, Math.max(0, s));
-const pct = (seconds) => `${((seconds / CYCLE) * 100).toFixed(2)}%`;
+const pct = (seconds, total) => `${((seconds / total) * 100).toFixed(2)}%`;
 const shortDate = (iso) => (iso ? new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : '');
 
 // ─── hero: pixel portrait + pixel wordmark ──────────────────────────────────
@@ -100,7 +100,8 @@ export function about(theme, { config }) {
     out.push(`<text x="64" y="${y}" font-size="13" fill="${theme.text}" class="f ${d.cls(delay + 0.08)}" xml:space="preserve"><tspan fill="${theme.dim}">${hash}</tspan> ${head}<tspan font-weight="600">${esc(e.message)}</tspan></text>`);
     if (e.when) out.push(`<text x="${WIDTH - 20}" y="${y}" font-size="11" fill="${theme.dim}" text-anchor="end" class="f ${d.cls(delay + 0.15)}">${esc(e.when)}</text>`);
   });
-  const css = `.v{animation:grow ${CYCLE}s ease-out infinite both;transform-box:fill-box;transform-origin:top}@keyframes grow{0%{transform:scaleY(0)}${pct(0.25 + entries.length * 0.3)}{transform:scaleY(1)}78%{transform:scaleY(1);opacity:1}81%{opacity:0}100%{opacity:0}}`;
+  // The graph line draws down alongside the commits, once.
+  const css = `.v{animation:grow ${(0.25 + entries.length * 0.3).toFixed(2)}s ease-out both;transform-box:fill-box;transform-origin:top}@keyframes grow{0%{transform:scaleY(0)}100%{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){.v{animation:none}}`;
   return svgDoc({ height: H, title: `About: ${entries.map((e) => e.message).join('; ')}`, theme, delays: d, body: out.join('\n'), css });
 }
 
@@ -371,20 +372,24 @@ export function footer(theme, { data }) {
   const squares = 60;
   const fill = 2.0;
   const frames = 6;
+  // The counter steps through its frames while the bar fills, then stays on "done."
+  const total_s = 0.2 + fill + 0.05;
   const css = [];
   for (let k = 0; k < frames; k++) {
     const p = Math.round(((k + 1) / frames) * 100);
     const n = Math.round((total * p) / 100);
     const start = 0.2 + (k * fill) / frames;
-    const end = k === frames - 1 ? CYCLE * 0.78 : 0.2 + ((k + 1) * fill) / frames;
-    const text = k === frames - 1 ? `Writing objects: 100% (${fmt(total)}/${fmt(total)}), done.` : `Writing objects: ${String(p).padStart(3, ' ')}% (${fmt(n)}/${fmt(total)})`;
-    css.push(`.w${k}{animation:w${k} ${CYCLE}s linear infinite both}@keyframes w${k}{0%{opacity:0}${pct(start)}{opacity:0}${pct(start + 0.01)}{opacity:1}${pct(end)}{opacity:1}${pct(end + 0.01)}{opacity:0}100%{opacity:0}}`);
+    const last = k === frames - 1;
+    const end = 0.2 + ((k + 1) * fill) / frames;
+    const text = last ? `Writing objects: 100% (${fmt(total)}/${fmt(total)}), done.` : `Writing objects: ${String(p).padStart(3, ' ')}% (${fmt(n)}/${fmt(total)})`;
+    const hide = last ? '' : `${pct(end, total_s)}{opacity:1}${pct(end + 0.01, total_s)}{opacity:0}`;
+    css.push(`.w${k}{animation:w${k} ${total_s.toFixed(2)}s linear both}@keyframes w${k}{0%{opacity:0}${pct(start, total_s)}{opacity:0}${pct(start + 0.01, total_s)}{opacity:1}${hide}100%{opacity:${last ? 1 : 0}}}`);
     out.push(`<text x="20" y="58" font-size="12" fill="${theme.dim}" class="w${k}" xml:space="preserve">${esc(text)}</text>`);
   }
   const bw = (WIDTH - 40) / squares;
   for (let i = 0; i < squares; i++) {
     out.push(`<rect x="${r1(20 + i * bw)}" y="74" width="${r1(bw - 3)}" height="14" rx="1.5" fill="${i % 7 === 3 ? theme.slab[0] : theme.red}" class="p ${d.cls(0.2 + (i / squares) * fill)}"/>`);
   }
-  css.push('@media (prefers-reduced-motion:reduce){[class^=w]{animation:none;opacity:0}.w5{opacity:1}}');
+  css.push(`@media (prefers-reduced-motion:reduce){[class^=w]{animation:none;opacity:0}.w${frames - 1}{opacity:1}}`);
   return svgDoc({ height: H, title: `git push origin main: ${fmt(total)} contributions pushed`, theme, delays: d, body: out.join('\n'), css: css.join('') });
 }

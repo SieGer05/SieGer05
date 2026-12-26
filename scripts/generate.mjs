@@ -77,7 +77,7 @@ ${config.socials.map((s) => `<a href="${s.url}">${pic(`social-${s.kind}.svg`, s.
 
 ${pic('footer.svg', `git push origin main`)}
 
-<sub>Every card is an animated SVG that rebuilds itself out of squares. The numbers refresh daily from the GitHub API.</sub>
+<sub>Every card builds itself out of squares when the page loads. Reload to watch it again. The numbers refresh daily from the GitHub API.</sub>
 
 </div>
 `;

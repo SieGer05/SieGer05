@@ -2,14 +2,14 @@
 <title id="t">DJILI: AI software engineer who builds AI you can trust. Casablanca, Morocco</title>
 <style>
 text{font-family:ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
-.p{animation:pop 12s cubic-bezier(.2,.8,.3,1) infinite both;transform-box:fill-box;transform-origin:center}
-.f{animation:fade 12s ease-out infinite both}
-.n{animation:noise 12s linear infinite both}
-.g{animation:glow 1.6s ease-in-out infinite alternate}
-@keyframes pop{0%{opacity:0;transform:scale(.1)}2.5%{opacity:1;transform:scale(1.3)}4.5%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}81%{opacity:0;transform:scale(.1)}100%{opacity:0;transform:scale(.1)}}
-@keyframes fade{0%{opacity:0;transform:translateX(-6px)}4%{opacity:1;transform:translateX(0)}78%{opacity:1;transform:translateX(0)}81%{opacity:0}100%{opacity:0}}
-@keyframes noise{0%{opacity:0}1%{opacity:.9}8%{opacity:.6}13%{opacity:0}100%{opacity:0}}
-@keyframes glow{from{opacity:.55}to{opacity:1}}
+.p{animation:pop .5s cubic-bezier(.2,.8,.3,1) both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade .45s ease-out both}
+.n{animation:noise 1.5s linear both}
+.g{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes pop{0%{opacity:0;transform:scale(.1)}55%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0;transform:translateX(-6px)}100%{opacity:1;transform:translateX(0)}}
+@keyframes noise{0%{opacity:0}8%{opacity:.9}55%{opacity:.6}100%{opacity:0}}
+@keyframes glow{from{opacity:.6}to{opacity:1}}
 .d6{animation-delay:0.30s}.d7{animation-delay:0.35s}.d14{animation-delay:0.70s}.d12{animation-delay:0.60s}.d11{animation-delay:0.55s}.d10{animation-delay:0.50s}.d15{animation-delay:0.75s}.d13{animation-delay:0.65s}.d8{animation-delay:0.40s}.d9{animation-delay:0.45s}.d17{animation-delay:0.85s}.d16{animation-delay:0.80s}.d18{animation-delay:0.90s}.d19{animation-delay:0.95s}.d20{animation-delay:1.00s}.d21{animation-delay:1.05s}.d22{animation-delay:1.10s}.d23{animation-delay:1.15s}.d24{animation-delay:1.20s}.d25{animation-delay:1.25s}.d26{animation-delay:1.30s}.d27{animation-delay:1.35s}.d28{animation-delay:1.40s}.d29{animation-delay:1.45s}.d31{animation-delay:1.55s}.d30{animation-delay:1.50s}.d33{animation-delay:1.65s}.d32{animation-delay:1.60s}.d34{animation-delay:1.70s}.d35{animation-delay:1.75s}.d36{animation-delay:1.80s}.d37{animation-delay:1.85s}.d38{animation-delay:1.90s}.d39{animation-delay:1.95s}.d41{animation-delay:2.05s}.d5{animation-delay:0.25s}.d4{animation-delay:0.20s}.d2{animation-delay:0.10s}.d0{animation-delay:0.00s}.d1{animation-delay:0.05s}.d3{animation-delay:0.15s}.c0{fill:#5a0a0f}.c1{fill:#7d0e14}.c2{fill:#a3131a}.c3{fill:#c71a21}.c4{fill:#e5262c}.c5{fill:#f4514b}.c6{fill:#f8827a}.c7{fill:#fbb0a7}.c8{fill:#fdd8d1}
 @media (prefers-reduced-motion:reduce){.p,.f,.g{animation:none}.n{display:none}}
 </style>

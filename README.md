@@ -86,6 +86,6 @@
   <img alt="git push origin main" src="https://raw.githubusercontent.com/SieGer05/SieGer05/main/assets/dark/footer.svg" width="100%">
 </picture>
 
-<sub>Every card is an animated SVG that rebuilds itself out of squares. The numbers refresh daily from the GitHub API.</sub>
+<sub>Every card builds itself out of squares when the page loads. Reload to watch it again. The numbers refresh daily from the GitHub API.</sub>
 
 </div>

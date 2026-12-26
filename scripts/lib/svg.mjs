@@ -1,9 +1,10 @@
-// Shared drawing helpers: themes, the build-hold-clear-rebuild animation,
+// Shared drawing helpers: themes, the build-once animation,
 // section headers, a pixel font and a little text layout.
 
 export const WIDTH = 840;
-export const CYCLE = 12; // seconds for one build, hold, clear, rebuild loop
-export const MAX_DELAY = 2.2; // the last square must clear before the loop restarts
+// Every card builds once when the page loads and then holds. The last square
+// starts this many seconds in, so a card is complete in under 3 seconds.
+export const MAX_DELAY = 2.2;
 export const FONT = "ui-monospace,'SFMono-Regular','SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace";
 
 export const THEMES = {
@@ -78,17 +79,16 @@ export class Delays {
 }
 
 export function baseCss(theme, delays, extra = '') {
-  const c = CYCLE;
   return `<style>
 text{font-family:${FONT}}
-.p{animation:pop ${c}s cubic-bezier(.2,.8,.3,1) infinite both;transform-box:fill-box;transform-origin:center}
-.f{animation:fade ${c}s ease-out infinite both}
-.n{animation:noise ${c}s linear infinite both}
-.g{animation:glow 1.6s ease-in-out infinite alternate}
-@keyframes pop{0%{opacity:0;transform:scale(.1)}2.5%{opacity:1;transform:scale(1.3)}4.5%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}81%{opacity:0;transform:scale(.1)}100%{opacity:0;transform:scale(.1)}}
-@keyframes fade{0%{opacity:0;transform:translateX(-6px)}4%{opacity:1;transform:translateX(0)}78%{opacity:1;transform:translateX(0)}81%{opacity:0}100%{opacity:0}}
-@keyframes noise{0%{opacity:0}1%{opacity:.9}8%{opacity:.6}13%{opacity:0}100%{opacity:0}}
-@keyframes glow{from{opacity:.55}to{opacity:1}}
+.p{animation:pop .5s cubic-bezier(.2,.8,.3,1) both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade .45s ease-out both}
+.n{animation:noise 1.5s linear both}
+.g{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes pop{0%{opacity:0;transform:scale(.1)}55%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{0%{opacity:0;transform:translateX(-6px)}100%{opacity:1;transform:translateX(0)}}
+@keyframes noise{0%{opacity:0}8%{opacity:.9}55%{opacity:.6}100%{opacity:0}}
+@keyframes glow{from{opacity:.6}to{opacity:1}}
 ${delays.css()}${extra}
 @media (prefers-reduced-motion:reduce){.p,.f,.g{animation:none}.n{display:none}}
 </style>`;
