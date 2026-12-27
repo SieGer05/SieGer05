@@ -12,69 +12,32 @@
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.4453843047705138
+   "share": 0.44541393686718284
   },
   {
    "name": "Python",
-   "share": 0.2928440103393395
+   "share": 0.29282836422240127
   },
   {
    "name": "Java",
-   "share": 0.17013661697582202
+   "share": 0.1701275268892548
   },
   {
    "name": "CSS",
-   "share": 0.0284279281291524
+   "share": 0.028426409277230846
   },
   {
    "name": "Shell",
-   "share": 0.023729502417096524
+   "share": 0.023728234593420452
   },
   {
    "name": "Other",
-   "share": 0.03947763736807576
+   "share": 0.03947552815050976
   }
  ],
  "calendar": {
   "total": 1035,
   "weeks": [
-   [
-    {
-     "date": "2025-12-21",
-     "count": 0,
-     "weekday": 0
-    },
-    {
-     "date": "2025-12-22",
-     "count": 8,
-     "weekday": 1
-    },
-    {
-     "date": "2025-12-23",
-     "count": 0,
-     "weekday": 2
-    },
-    {
-     "date": "2025-12-24",
-     "count": 0,
-     "weekday": 3
-    },
-    {
-     "date": "2025-12-25",
-     "count": 0,
-     "weekday": 4
-    },
-    {
-     "date": "2025-12-26",
-     "count": 30,
-     "weekday": 5
-    },
-    {
-     "date": "2025-12-27",
-     "count": 13,
-     "weekday": 6
-    }
-   ],
    [
     {
      "date": "2025-12-28",
@@ -1998,14 +1961,21 @@
      "count": 1,
      "weekday": 6
     }
+   ],
+   [
+    {
+     "date": "2026-12-27",
+     "count": 0,
+     "weekday": 0
+    }
    ]
   ]
  },
  "streaks": {
   "current": {
-   "length": 7,
-   "start": "2026-12-20",
-   "end": "2026-12-26"
+   "length": 0,
+   "start": null,
+   "end": null
   },
   "longest": {
    "length": 11,
