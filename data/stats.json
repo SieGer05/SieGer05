@@ -3,7 +3,7 @@
  "name": "Mohamed Amine DJILI",
  "counts": {
   "commits": 478,
-  "prs": 75,
+  "prs": 77,
   "issues": 0,
   "repos": 41,
   "stars": 4,
@@ -36,7 +36,7 @@
   }
  ],
  "calendar": {
-  "total": 1075,
+  "total": 1161,
   "weeks": [
    [
     {
@@ -1980,17 +1980,22 @@
     },
     {
      "date": "2026-12-30",
-     "count": 6,
+     "count": 61,
      "weekday": 3
+    },
+    {
+     "date": "2026-12-31",
+     "count": 31,
+     "weekday": 4
     }
    ]
   ]
  },
  "streaks": {
   "current": {
-   "length": 3,
+   "length": 4,
    "start": "2026-12-28",
-   "end": "2026-12-30"
+   "end": "2026-12-31"
   },
   "longest": {
    "length": 11,
